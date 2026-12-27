@@ -1,0 +1,10 @@
+.git
+**/__pycache__
+MH_NC/net_sim
+MH_NC/docs
+MH_NC/examples
+MH_NC/simply_notes.ipynb
+MH_NC/run/ff_log*
+MH_NC/PastResults
+!MH_NC/PastResults/*/MIXALL/RTT*/dec_times_rep=*_ch=1.npy
+!MH_NC/PastResults/*/MIXALL/RTT*/erasures_rep=*_ch=1.npy
